@@ -14,7 +14,10 @@ from app.database import (
 # Allow the React + Vite frontend to access the backend API.
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=["http://localhost:5173",
+                   "https://ai-appointment-assistant-mu.vercel.app",
+                   ],
+    
     allow_credentials=True,
     allow_methods=["GET", "OPTIONS"],
     allow_headers=["*"],
