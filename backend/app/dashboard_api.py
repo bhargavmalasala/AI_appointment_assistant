@@ -19,7 +19,7 @@ app.add_middleware(
                    ],
     
     allow_credentials=True,
-    allow_methods=["GET", "OPTIONS"],
+    allow_methods=["*"],
     allow_headers=["*"],
 )
 
